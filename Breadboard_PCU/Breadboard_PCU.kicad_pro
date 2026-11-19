@@ -28,12 +28,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "lib_symbol_mismatch|533400|317500|1c1402e1-60b1-4722-9433-492b6ae7f2a9|00000000-0000-0000-0000-000000000000|||",
-        "I have changed the numbering on the pins"
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -287,14 +282,14 @@
         "wire_width": 6
       },
       {
-        "name": "PWR_input",
+        "name": "power_input",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
-        "name": "PWR_output",
+        "name": "power_output",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
@@ -308,27 +303,27 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "GND",
+        "netclass": "Default",
         "pattern": "GND"
       },
       {
-        "netclass": "PWR_input",
+        "netclass": "power_input",
         "pattern": "12V"
       },
       {
-        "netclass": "PWR_output",
+        "netclass": "power_output",
         "pattern": "5V"
       },
       {
-        "netclass": "PWR_output",
+        "netclass": "power_output",
         "pattern": "3.3V"
       },
       {
-        "netclass": "PWR_input",
+        "netclass": "power_input",
         "pattern": "PWR_input"
       },
       {
-        "netclass": "PWR_output",
+        "netclass": "power_output",
         "pattern": "PWR_output"
       }
     ]
