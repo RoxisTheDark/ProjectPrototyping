@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.0.1"
+      "sch_revision": "0.1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Icarus.kicad_pro",
+    "filename": "Iomedae.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -280,6 +280,13 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "Power_IO",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -287,7 +294,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/*_P"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -468,7 +480,13 @@
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
-      "field_names": [],
+      "field_names": [
+        {
+          "name": "Short description",
+          "url": false,
+          "visible": true
+        }
+      ],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
@@ -497,18 +515,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Icarus.kicad_sch",
-        "name": "Icarus",
+        "filename": "Iomedae.kicad_sch",
+        "name": "Iomedae",
         "uuid": "8f3e226a-3a28-4699-b283-d0c7cf187701"
       }
     ],
-    "used_designators": "#PWR1,C1-3,D1-2,J1-4,L1,Q1,R1-4,U1-3",
+    "used_designators": "#FLG1,#PWR1,C1-3,D1-2,J1-4,L1,Q1,R1-4,SW1,U1-3",
     "variants": []
   },
   "sheets": [
     [
       "8f3e226a-3a28-4699-b283-d0c7cf187701",
-      "Icarus"
+      "Iomedae"
     ]
   ],
   "text_variables": {},
